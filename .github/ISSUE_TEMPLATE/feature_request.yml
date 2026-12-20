@@ -1,0 +1,28 @@
+name: Предложение
+description: Идея для документации, OpenAPI-спецификации или SDK
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предложение
+      description: Что добавить или изменить и зачем. Привяжите к конкретному эндпоинту или разделу документации.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Основание
+      description: Чем подтверждается необходимость. Если предложение опирается на поведение API — приложите дословный ответ сервера с датой снятия; если удобство SDK — пример кода, который станет возможным.
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: К какому репозиторию относится
+      options:
+        - Документация (infobus-kz-unofficial)
+        - SDK (typescript-sdk)
+        - Организация в целом
+    validations:
+      required: true

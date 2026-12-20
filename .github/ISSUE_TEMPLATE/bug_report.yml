@@ -1,0 +1,43 @@
+name: Сообщение об ошибке
+description: Что-то в документации или SDK не соответствует реальному поведению API
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Утверждения об API принимаются только вместе с дословным (вербатим) ответом сервера. Перед отправкой проверьте, что ошибка воспроизводится живым запросом прямо сейчас.
+  - type: textarea
+    id: what-broke
+    attributes:
+      label: Что сломалось
+      description: Какой эндпоинт, страница документации или метод SDK; что именно не так.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемое поведение
+      description: Что написано в документации или что возвращает тип в SDK.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактическое поведение
+      description: Что вернул сервер или SDK фактически. Приложите дословный ответ и укажите дату проверки.
+    validations:
+      required: true
+  - type: input
+    id: version-or-date
+    attributes:
+      label: Версия SDK или дата проверки API
+      description: Например, «typescript-sdk 0.3.1» или «API проверен 2026-12-18».
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Минимальное воспроизведение
+      description: Готовая команда curl или минимальный фрагмент кода, который воспроизводит проблему.
+    validations:
+      required: true

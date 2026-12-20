@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Документация API infobus.kz
+    url: https://github.com/Unoffical-infobus/infobus-kz-unofficial
+    about: Справочник по эндпоинтам, гайды и коллекция дословных ответов сервера — прежде чем открывать issue, сверьтесь с документацией.
